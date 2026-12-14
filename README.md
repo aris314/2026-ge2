@@ -308,7 +308,7 @@ Link: https://screenshot-to-spark-7858.lovable.app/
 
 Ο πηγαίος κώδικας του διαδραστικού προσχεδίου που αναπτύξαμε με τη χρήση του Lovable, καθώς και η σχετική τεκμηρίωση και οι οδηγίες εγκατάστασης, εκτέλεσης και λειτουργίας του, διατίθενται δημόσια μέσω του αποθετηρίου που δημιουργήσαμε στον οργανισμό GitHub της ομάδας μας:
 
-FireAlert – Lovable – GitHub Repository
+[FireAlert – Lovable – GitHub Repository](https://github.com/sdy60-2026/firealert-lovable)
 
 Για την ανάπτυξη του προσχεδίου βασιστήκαμε στο χαμηλής πιστότητας πρότυπο που αναπτύχθηκε στο figma στο προηγούμενο ερώτημα
 
@@ -423,7 +423,7 @@ Link: https://firealert-academic-p-4nuc.bolt.host/
 
 To link του github στο ομαδικό αποθετήριο είναι το 
 
-Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
+Link: https://github.com/sdy60-2026/firealert-bolt
 
 
 
@@ -431,7 +431,7 @@ Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
 
 Εικόνα 6: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Κεντρική Οθόνη
 
-Εικόνα 6: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Οθόνη Οδηγιών
+Εικόνα 7: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Οθόνη Οδηγιών
 
 Κατα το δεύτερο σενάριο τώρα, αυτό του Νίκου, εργαστήκαμε αναλόγως ακολουθώντας τις σχεδιαστικές προδιαγραφές του πρωτοτύπου χαμηλής πιστότητας που δημιουργήθηκε στο Figma κατά το Μέρος Β της εργασίας.
 
@@ -439,7 +439,7 @@ Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
 
 Διαδραστικό πρωτότυπο – Bolt.new
 
-Πηγαίος κώδικας και τεκμηρίωση – Ομαδικό αποθετήριο GitHub
+[Πηγαίος κώδικας και τεκμηρίωση – Ομαδικό αποθετήριο GitHub](https://github.com/sdy60-2026/firealert-bolt)
 
 
 
