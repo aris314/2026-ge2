@@ -303,7 +303,7 @@ Link του Lovable στο οποίο μπορούμε να δούμε την λ
 Link: https://screenshot-to-spark-7858.lovable.app/
 
 
-
+![FireAlert Lovable](FireAlert_Lovable.png)
 Εικόνα 1: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable
 
 Ο πηγαίος κώδικας του διαδραστικού προσχεδίου που αναπτύξαμε με τη χρήση του Lovable, καθώς και η σχετική τεκμηρίωση και οι οδηγίες εγκατάστασης, εκτέλεσης και λειτουργίας του, διατίθενται δημόσια μέσω του αποθετηρίου που δημιουργήσαμε στον οργανισμό GitHub της ομάδας μας:
@@ -418,7 +418,7 @@ Link: https://firealert-academic-p-4nuc.bolt.host/
 
 
 
-
+![FireAlert Bolt](FireAlert_Bolt.png)
 Εικόνα 5: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new 
 
 To link του github στο ομαδικό αποθετήριο είναι το 
